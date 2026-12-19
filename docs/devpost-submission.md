@@ -21,5 +21,10 @@ Accessible local-first scientific exploration for classrooms and self-study. Fut
 ## Acknowledgments
 ChatGPT generated architecture, source, tests and docs in this session; participant must list their actual contribution after review. No pre-existing project code was imported. Standard scientific formulas and Web Crypto are used. No external datasets. The written deadline conflicts with the schedule; organizer confirmation is required.
 
+## Verified links
+- Source: https://github.com/CodesbyFebin/STEMProof
+- Working public demo: https://codesbyfebin.github.io/STEMProof/
+- Tests: 14 passing locally; first GitHub Pages workflow succeeded. Each live experiment verified; tampered receipt rejected.
+
 ## Submission checks (not yet completed)
-Confirm student eligibility and deadline; add verified public repository and demo links; record and upload actual 2–5 minute video; review ownership and disclosures; submit only if eligible. Do not state publication, tests or results that have not been verified.
+Confirm student eligibility and deadline; record and upload actual 2–5 minute video; review ownership and disclosures; submit only if eligible. Do not state publication, tests or results that have not been verified.

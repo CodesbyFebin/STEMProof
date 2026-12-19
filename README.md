@@ -1,6 +1,8 @@
 # STEMProof
 **Make science reproducible.** An original browser-first scientific laboratory for exploring numerical models and sharing replayable execution receipts.
 
+**Live deployment:** https://codesbyfebin.github.io/STEMProof/
+
 ## Run locally
 Requires Node.js 24+. No npm dependencies or API keys.
 ```sh
@@ -29,6 +31,9 @@ Create a public repository, push these files to main, enable GitHub Actions as t
 
 ## Documentation
 [Methodology](docs/methodology.md) · [Protocol](docs/protocol.md) · [Disclosure](docs/disclosure.md) · [Devpost draft](docs/devpost-submission.md) · [Demo script](docs/demo-script.md)
+
+## Validation
+14 automated tests pass locally. The first GitHub Pages workflow succeeded, and the public browser lab was tested for all four computations, receipt replay and tamper rejection. See [validation report](docs/validation.md).
 
 ## License and disclosure
 MIT proposed; original AI-assisted code, standard formulas, no reused AirZk or Browasm code. See disclosure for the precise scope and deadline conflict. The participant must review eligibility and actual contributions before submitting.
