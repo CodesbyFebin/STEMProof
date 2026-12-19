@@ -1,0 +1,2 @@
+import {readFile} from 'node:fs/promises';import {verify} from '../dist/receipt.js';
+try{const path=process.argv[2];if(!path)throw Error('Usage: npm run verify -- receipt.json');const b=await readFile(path);if(b.length>256000)throw Error('Receipt exceeds 256 KB');const result=await verify(JSON.parse(b.toString()));console.log(JSON.stringify(result,null,2));process.exitCode=result.valid?0:1;}catch(e){console.error(e.message);process.exitCode=1;}

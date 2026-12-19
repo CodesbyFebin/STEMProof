@@ -1,0 +1,10 @@
+# STEMProof
+> Browser-first educational scientific laboratory with SHA-256 receipts and deterministic replay.
+
+- [Lab](./): projectile motion, pendulum, solar energy, numerical integration.
+- [Scientific methodology](./docs/methodology.md): equations, units, assumptions and validation.
+- [Receipt protocol](./docs/protocol.md): canonicalization, hashing, replay and limitations.
+- [Disclosure](./docs/disclosure.md): AI-assisted development and hackathon timing.
+- [Documentation](./docs/): model and verification resources.
+
+STEMProof is not a zkVM, STARK proof, signature, measurement system, or weather forecast.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://codesbyfebin.github.io/STEMProof/sitemap.xml
